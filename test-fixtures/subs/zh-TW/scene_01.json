@@ -1,0 +1,16 @@
+[
+  {
+    "text": "歡迎來到 Docker 容器化基礎教學，",
+    "words": [],
+    "start_sec": 0.1,
+    "end_sec": 3.2,
+    "highlights": ["容器化", "基礎教學"]
+  },
+  {
+    "text": "今天我們會從零開始學習 Docker 的核心概念。",
+    "words": [],
+    "start_sec": 3.2,
+    "end_sec": 6.325,
+    "highlights": ["從零開始", "核心概念"]
+  }
+]

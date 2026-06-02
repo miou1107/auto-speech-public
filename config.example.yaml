@@ -1,0 +1,75 @@
+# Where rendered videos + intermediate files are written.
+# Default: ~/Documents/gen_video  (override with env AUTO_SPEECH_OUTPUT_BASE or --output-base)
+# output_base: ~/Documents/gen_video
+
+voice:
+  engine: "edge"
+  default_voice: "zh-TW-YunJheNeural"
+languages:
+  - code: "zh-TW"
+    voice: "zh-TW-YunJheNeural"
+    subtitle_font: "Noto Sans TC"
+encoding_mode: "quality"
+output_modes:
+  long:
+    enabled: true
+    include_intro: true
+    include_outro: true
+    transitions: true
+    ken_burns: true
+    subtitle_position: "bottom"
+    subtitle_size: 48
+    platforms: [youtube]
+  short:
+    enabled: true
+    include_intro: false
+    include_outro: false
+    end_card: true
+    transitions: false
+    ken_burns: false
+    subtitle_position: "center"
+    subtitle_size: 64
+    max_duration: 60
+    slide_selection: "auto"
+    platforms: [youtube_shorts]
+platforms:
+  youtube:
+    enabled: true
+    resolution: "1920x1080"
+    fps: 30
+    aspect_ratio: "16:9"
+    privacy: "unlisted"
+    category: "27"
+    language: "zh-TW"
+    subtitles: true
+    chapters: true
+  youtube_shorts:
+    enabled: false
+    resolution: "1080x1920"
+    fps: 30
+    aspect_ratio: "9:16"
+    max_duration: 60
+    crop_strategy: "center"
+  threads:
+    enabled: false
+    resolution: "1080x1080"
+    fps: 30
+    aspect_ratio: "1:1"
+    max_duration: 300
+    crop_strategy: "center"
+  line_voom:
+    enabled: false
+    resolution: "1080x1080"
+    fps: 30
+    aspect_ratio: "1:1"
+    max_duration: 300
+
+# Slide region zoom — auto-zoom into specific slide areas during narration
+focus_regions:
+  enabled: true                    # set false to disable entirely
+  mode: "ai_draft"                 # manual | ai_draft | ai_auto
+                                   #   manual  — only hand-written overrides
+                                   #   ai_draft — AI writes scene_NN.draft.json for review; render uses manual override only
+                                   #   ai_auto — AI result applied directly to render
+  model: "gemini-2.5-flash"        # or "gemini-2.5-pro" for higher accuracy
+  min_scene_sec: 8                 # skip scenes shorter than this

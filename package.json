@@ -1,0 +1,49 @@
+{
+  "name": "auto-speech",
+  "version": "2.9.7",
+  "type": "module",
+  "bin": {
+    "auto-speech": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "npx remotion studio",
+    "render": "npx remotion render",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google-cloud/text-to-speech": "^6.4.0",
+    "@google/generative-ai": "^0.24.0",
+    "@mozilla/readability": "^0.6.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/layout-utils": "^4.0.448",
+    "@remotion/lottie": "^4.0.448",
+    "@remotion/media-utils": "^4.0.448",
+    "@remotion/motion-blur": "^4.0.448",
+    "@remotion/noise": "^4.0.448",
+    "@remotion/paths": "^4.0.448",
+    "@remotion/transitions": "^4.0.0",
+    "commander": "^13.0.0",
+    "dotenv": "^17.4.2",
+    "edge-tts": "^1.0.1",
+    "googleapis": "^148.0.0",
+    "jsdom": "^26.0.0",
+    "jszip": "^3.10.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "undici": "^8.1.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.0.0",
+    "@types/react": "^19.0.0",
+    "playwright": "^1.59.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

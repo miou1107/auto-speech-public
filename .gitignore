@@ -1,0 +1,31 @@
+node_modules/
+dist/
+# Video production artifacts — stay out of git
+# Renders default to ~/Documents/gen_video; output/ kept ignored as belt-and-suspenders
+# (see config.example.yaml or --output-base)
+output/
+logs/
+*.mp4
+*.mp3
+*.log
+
+# Allow brand SFX stubs (tiny silent placeholders LongVideo references)
+!brands/*/sfx/*.mp3
+
+# Allow pre-rendered intro/outro mp4s committed alongside brand config
+!brands/*/intro_outro/*.mp4
+
+# macOS cruft
+.DS_Store
+
+# Secrets
+.env
+
+# Python cruft (from the old Python prototype + any ad-hoc scripts)
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Old Python prototype (superseded by TypeScript pipeline; kept locally for reference)
+/auto_speech/
+/tests/

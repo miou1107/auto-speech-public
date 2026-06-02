@@ -1,0 +1,23 @@
+[
+  {
+    "text": "Docker 是一個開源的容器化平台，",
+    "words": [],
+    "start_sec": 0.1,
+    "end_sec": 3.1,
+    "highlights": ["開源", "容器化平台"]
+  },
+  {
+    "text": "它可以讓你把應用程式和所有的依賴打包在一起，",
+    "words": [],
+    "start_sec": 3.1,
+    "end_sec": 6.5,
+    "highlights": ["應用程式", "依賴", "打包"]
+  },
+  {
+    "text": "確保在任何環境都能一致地運行。",
+    "words": [],
+    "start_sec": 6.5,
+    "end_sec": 8.95,
+    "highlights": ["任何環境", "一致"]
+  }
+]

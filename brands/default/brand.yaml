@@ -1,0 +1,73 @@
+name: "Default"
+colors:
+  primary: "#A67C52"        # warm burnt sienna (for ink / accents)
+  secondary: "#F5EFE6"      # cream parchment (light background)
+  accent: "#8B4513"         # saddle brown / dark burnished gold
+  text: "#2B2B2B"           # dark charcoal ink
+  subtitle_bg: "rgba(245, 239, 230, 0.92)"
+typography:
+  title: "Noto Serif TC"
+  subtitle: "LXGW WenKai TC"
+  subtitle_size: 44
+# Intro / outro disabled by default. Drop your own mp4 in brands/default/intro_outro/
+# and flip enabled to true to use.
+intro:
+  enabled: false
+  style: "minimal"
+  duration: 6
+  video_path: "brands/default/intro_outro/intro.mp4"
+outro:
+  enabled: false
+  style: "minimal"
+  duration: 15
+  subscribe_text: "Subscribe"
+  social_links: []
+  video_path: "brands/default/intro_outro/outro.mp4"
+publish:
+  # publish-youtube --auto-schedule uses this to pick the next slot.
+  schedule:
+    daily_slot: "07:00"
+    timezone: "Asia/Taipei"
+thumbnail:
+  # 1920×1080 YT thumbnail. Customize character_prompt before enabling.
+  # provider: "gemini" requires GEMINI_API_KEY (paid). "pollinations" is free fallback.
+  enabled: false
+  character_prompt: "professional spokesperson, neutral expression, clean background"
+  style: "realistic"
+  provider: "gemini"
+  callouts:
+    style: "tag"
+    max_count: 3
+hook:
+  # Cold-open hook. mild=gentle / moderate=urgent / fierce=high-pressure
+  enabled: false
+  duration: 15
+  cut_interval: 1.8
+  threat_level: "moderate"
+watermark_position: "bottom-right"
+watermark_opacity: 0.3
+transitions:
+  title_slide: "zoom"
+  content_slide: "crossfade"
+  duration: 1.0
+designer:
+  style: "cinematic"
+  provider: "gemini"
+  negative_prompt: "text, watermark, blurry"
+# Background music disabled by default. Drop an mp3 path here and re-enable to use.
+background_music:
+  enabled: false
+  path: ""
+  volume_idle: 0.32
+  volume_ducked: 0.02
+  duck_transition_sec: 1.0
+  volume: 0.10
+  fade_in_sec: 2
+  fade_out_sec: 3
+voice:
+  provider: "edge-tts"
+  rates:
+    title: "+10%"
+    content: "+15%"
+    summary: "+8%"
+    cta: "+12%"

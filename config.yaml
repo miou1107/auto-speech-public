@@ -1,0 +1,63 @@
+voice:
+  # engine: "edge"   → Microsoft Edge TTS (free, default male voice YunJhe)
+  # engine: "google" → Google Cloud WaveNet (requires GOOGLE_APPLICATION_CREDENTIALS)
+  engine: "edge"
+  default_voice: "zh-TW-YunJheNeural"
+languages:
+  - code: "zh-TW"
+    voice: "zh-TW-YunJheNeural"
+    subtitle_font: "Noto Sans TC"
+encoding_mode: "quality"
+output_modes:
+  long:
+    enabled: true
+    include_intro: true
+    include_outro: true
+    transitions: true
+    ken_burns: true
+    subtitle_position: "bottom"
+    subtitle_size: 48
+    platforms: [youtube]
+  short:
+    enabled: true
+    include_intro: false
+    include_outro: false
+    end_card: true
+    transitions: false
+    ken_burns: false
+    subtitle_position: "center"
+    subtitle_size: 64
+    max_duration: 60
+    slide_selection: "auto"
+    platforms: [youtube_shorts]
+platforms:
+  youtube:
+    enabled: true
+    resolution: "1920x1080"
+    fps: 30
+    aspect_ratio: "16:9"
+    privacy: "unlisted"
+    category: "27"
+    language: "zh-TW"
+    subtitles: true
+    chapters: true
+  youtube_shorts:
+    enabled: false
+    resolution: "1080x1920"
+    fps: 30
+    aspect_ratio: "9:16"
+    max_duration: 60
+    crop_strategy: "center"
+  threads:
+    enabled: false
+    resolution: "1080x1080"
+    fps: 30
+    aspect_ratio: "1:1"
+    max_duration: 300
+    crop_strategy: "center"
+  line_voom:
+    enabled: false
+    resolution: "1080x1080"
+    fps: 30
+    aspect_ratio: "1:1"
+    max_duration: 300

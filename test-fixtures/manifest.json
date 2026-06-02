@@ -1,0 +1,34 @@
+{
+  "title": "Docker 容器化基礎教學",
+  "description": "從零開始學習 Docker 的核心概念",
+  "tags": ["docker", "tutorial", "容器化"],
+  "language": "zh-TW",
+  "brand": "default",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "image_path": "test-fixtures/scenes/scene_01.png",
+      "audio_path": "test-fixtures/audio/zh-TW/scene_01.mp3",
+      "timing_path": null,
+      "karaoke_path": "test-fixtures/subs/zh-TW/scene_01.json",
+      "duration_sec": 6.3
+    },
+    {
+      "scene_number": 2,
+      "image_path": "test-fixtures/scenes/scene_02.png",
+      "audio_path": "test-fixtures/audio/zh-TW/scene_02.mp3",
+      "timing_path": null,
+      "karaoke_path": "test-fixtures/subs/zh-TW/scene_02.json",
+      "duration_sec": 8.9
+    },
+    {
+      "scene_number": 3,
+      "image_path": "test-fixtures/scenes/scene_03.png",
+      "audio_path": "test-fixtures/audio/zh-TW/scene_03.mp3",
+      "timing_path": null,
+      "karaoke_path": "test-fixtures/subs/zh-TW/scene_03.json",
+      "duration_sec": 5.5
+    }
+  ],
+  "output_dir": "test-fixtures"
+}
